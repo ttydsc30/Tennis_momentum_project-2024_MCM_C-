@@ -1,0 +1,27 @@
+method: bayes
+metric:
+  name: val_auc
+  goal: maximize
+parameters:
+  window:
+    values: [16, 32, 64]
+  hidden:
+    values: [128, 256]
+  dropout:
+    min: 0.05
+    max: 0.5
+  lr:
+    min: 0.0003
+    max: 0.004
+  wd:
+    values: [0.0, 1e-5, 1e-4, 5e-4]
+  loss_w_point:
+    values: [1.0]
+  loss_w_game:
+    values: [0.2, 0.3, 0.5]
+  loss_w_break:
+    values: [0.2, 0.3, 0.5]
+  batch_size:
+    values: [128, 256]
+  epochs:
+    value: 8

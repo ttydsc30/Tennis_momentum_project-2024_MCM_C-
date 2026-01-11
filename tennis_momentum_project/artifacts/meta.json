@@ -1,0 +1,376 @@
+{
+  "cat_cols": [
+    "player1",
+    "player2",
+    "server",
+    "serve_no",
+    "p1_score",
+    "p2_score",
+    "serve_width",
+    "serve_depth",
+    "return_depth",
+    "winner_shot_type"
+  ],
+  "num_cols": [
+    "set_no",
+    "game_no",
+    "point_no",
+    "p1_sets",
+    "p2_sets",
+    "p1_games",
+    "p2_games",
+    "p1_points_won",
+    "p2_points_won",
+    "p1_ace",
+    "p2_ace",
+    "p1_winner",
+    "p2_winner",
+    "p1_double_fault",
+    "p2_double_fault",
+    "p1_unf_err",
+    "p2_unf_err",
+    "p1_net_pt",
+    "p2_net_pt",
+    "p1_net_pt_won",
+    "p2_net_pt_won",
+    "p1_break_pt",
+    "p2_break_pt",
+    "p1_break_pt_won",
+    "p2_break_pt_won",
+    "p1_break_pt_missed",
+    "p2_break_pt_missed",
+    "p1_distance_run",
+    "p2_distance_run",
+    "rally_count",
+    "speed_mph",
+    "elapsed_seconds",
+    "delta_t"
+  ],
+  "match_col": "match_id",
+  "sort_cols": [
+    "set_no",
+    "game_no",
+    "point_no"
+  ],
+  "label_cols": [
+    "y_next_point",
+    "y_game_winner",
+    "y_break_ahead"
+  ],
+  "vocabs": {
+    "player1": {
+      "size": 21,
+      "sample": [
+        "<PAD>",
+        "<UNK>",
+        "Carlos Alcaraz",
+        "Andrey Rublev",
+        "Jannik Sinner",
+        "Daniil Medvedev",
+        "Christopher Eubanks",
+        "Alejandro Davidovich Fokina"
+      ]
+    },
+    "player2": {
+      "size": 24,
+      "sample": [
+        "<PAD>",
+        "<UNK>",
+        "Novak Djokovic",
+        "Holger Rune",
+        "Stefanos Tsitsipas",
+        "Matteo Berrettini",
+        "Roman Safiullin",
+        "Tommy Paul"
+      ]
+    },
+    "server": {
+      "size": 4,
+      "sample": [
+        "<PAD>",
+        "<UNK>",
+        "2",
+        "1"
+      ]
+    },
+    "serve_no": {
+      "size": 4,
+      "sample": [
+        "<PAD>",
+        "<UNK>",
+        "1",
+        "2"
+      ]
+    },
+    "p1_score": {
+      "size": 16,
+      "sample": [
+        "<PAD>",
+        "<UNK>",
+        "0",
+        "15",
+        "40",
+        "30",
+        "AD",
+        "1"
+      ]
+    },
+    "p2_score": {
+      "size": 17,
+      "sample": [
+        "<PAD>",
+        "<UNK>",
+        "0",
+        "15",
+        "40",
+        "30",
+        "AD",
+        "3"
+      ]
+    },
+    "serve_width": {
+      "size": 8,
+      "sample": [
+        "<PAD>",
+        "<UNK>",
+        "C",
+        "W",
+        "BW",
+        "BC",
+        "B",
+        "UNK"
+      ]
+    },
+    "serve_depth": {
+      "size": 5,
+      "sample": [
+        "<PAD>",
+        "<UNK>",
+        "NCTL",
+        "CTL",
+        "UNK"
+      ]
+    },
+    "return_depth": {
+      "size": 5,
+      "sample": [
+        "<PAD>",
+        "<UNK>",
+        "ND",
+        "D",
+        "UNK"
+      ]
+    },
+    "winner_shot_type": {
+      "size": 5,
+      "sample": [
+        "<PAD>",
+        "<UNK>",
+        "0",
+        "F",
+        "B"
+      ]
+    }
+  },
+  "vocab_maps": {
+    "player1": {
+      "<PAD>": 0,
+      "<UNK>": 1,
+      "Carlos Alcaraz": 2,
+      "Andrey Rublev": 3,
+      "Jannik Sinner": 4,
+      "Daniil Medvedev": 5,
+      "Christopher Eubanks": 6,
+      "Alejandro Davidovich Fokina": 7,
+      "Jiri Lehecka": 8,
+      "Daniel Elahi Galan": 9,
+      "Denis Shapovalov": 10,
+      "Grigor Dimitrov": 11,
+      "Hubert Hurkacz": 12,
+      "Alexander Zverev": 13,
+      "Lorenzo Musetti": 14,
+      "Roman Safiullin": 15,
+      "Laslo Djere": 16,
+      "Alexander Bublik": 17,
+      "Guido Pella": 18,
+      "Stan Wawrinka": 19,
+      "Frances Tiafoe": 20
+    },
+    "player2": {
+      "<PAD>": 0,
+      "<UNK>": 1,
+      "Novak Djokovic": 2,
+      "Holger Rune": 3,
+      "Stefanos Tsitsipas": 4,
+      "Matteo Berrettini": 5,
+      "Roman Safiullin": 6,
+      "Tommy Paul": 7,
+      "Alexander Bublik": 8,
+      "Mikael Ymer": 9,
+      "Nicolas Jarry": 10,
+      "David Goffin": 11,
+      "Christopher Eubanks": 12,
+      "Liam Broady": 13,
+      "Marton Fucsovics": 14,
+      "Christopher O'Connell": 15,
+      "Daniel Elahi Galan": 16,
+      "Quentin Halys": 17,
+      "Hubert Hurkacz": 18,
+      "Denis Shapovalov": 19,
+      "Maximilian Marterer": 20,
+      "Daniil Medvedev": 21,
+      "Grigor Dimitrov": 22,
+      "Jiri Lehecka": 23
+    },
+    "server": {
+      "<PAD>": 0,
+      "<UNK>": 1,
+      "2": 2,
+      "1": 3
+    },
+    "serve_no": {
+      "<PAD>": 0,
+      "<UNK>": 1,
+      "1": 2,
+      "2": 3
+    },
+    "p1_score": {
+      "<PAD>": 0,
+      "<UNK>": 1,
+      "0": 2,
+      "15": 3,
+      "40": 4,
+      "30": 5,
+      "AD": 6,
+      "1": 7,
+      "2": 8,
+      "3": 9,
+      "4": 10,
+      "5": 11,
+      "6": 12,
+      "8": 13,
+      "7": 14,
+      "9": 15
+    },
+    "p2_score": {
+      "<PAD>": 0,
+      "<UNK>": 1,
+      "0": 2,
+      "15": 3,
+      "40": 4,
+      "30": 5,
+      "AD": 6,
+      "3": 7,
+      "1": 8,
+      "2": 9,
+      "4": 10,
+      "6": 11,
+      "5": 12,
+      "7": 13,
+      "9": 14,
+      "8": 15,
+      "10": 16
+    },
+    "serve_width": {
+      "<PAD>": 0,
+      "<UNK>": 1,
+      "C": 2,
+      "W": 3,
+      "BW": 4,
+      "BC": 5,
+      "B": 6,
+      "UNK": 7
+    },
+    "serve_depth": {
+      "<PAD>": 0,
+      "<UNK>": 1,
+      "NCTL": 2,
+      "CTL": 3,
+      "UNK": 4
+    },
+    "return_depth": {
+      "<PAD>": 0,
+      "<UNK>": 1,
+      "ND": 2,
+      "D": 3,
+      "UNK": 4
+    },
+    "winner_shot_type": {
+      "<PAD>": 0,
+      "<UNK>": 1,
+      "0": 2,
+      "F": 3,
+      "B": 4
+    }
+  },
+  "scaler_mean": [
+    2.470345963756178,
+    5.912548050521691,
+    125.87397034596376,
+    0.770181219110379,
+    0.700164744645799,
+    2.4968423942888522,
+    2.415705656232839,
+    63.494233937397034,
+    62.34802306425041,
+    0.04750137287204832,
+    0.043931905546403076,
+    0.171609006040637,
+    0.16241076331685886,
+    0.016749038989566173,
+    0.018121911037891267,
+    0.12630422844590883,
+    0.13591433278418452,
+    0.1043382756727073,
+    0.128500823723229,
+    0.07482152663371774,
+    0.08745194947830862,
+    0.03802855573860516,
+    0.031164195496979682,
+    0.01386600768808347,
+    0.01043382756727073,
+    0.02416254805052169,
+    0.02073036792970895,
+    14.002310680944536,
+    13.869239017023613,
+    3.1289126853377267,
+    112.68094453596925,
+    6486.681768259198,
+    57.62850082372323
+  ],
+  "scaler_scale": [
+    1.1942450051678624,
+    3.4133040157161987,
+    80.28469584365081,
+    0.8071348640352383,
+    0.7282598513442572,
+    1.8499049122552598,
+    1.811066539063002,
+    41.51488349491077,
+    39.34819145077033,
+    0.21270870327120836,
+    0.20494363425455545,
+    0.37704025658592694,
+    0.3688272051729564,
+    0.12832968745575657,
+    0.13339230629322676,
+    0.33219191790679153,
+    0.34269757356598607,
+    0.30569887128079726,
+    0.334646622612093,
+    0.26310314666669726,
+    0.28249620530327835,
+    0.1912652207983484,
+    0.17376129723274317,
+    0.1169347746347402,
+    0.10161182416218692,
+    0.15355363662977156,
+    0.14248024345574317,
+    13.491934725952344,
+    13.60671111866847,
+    3.1919627019725056,
+    12.2338077043699,
+    8343.152672525544,
+    1024.42479237562
+  ]
+}

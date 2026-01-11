@@ -1,4 +1,4 @@
-# Tennis Momentum & Next-Point Prediction — Bonus Track
+# Tennis Momentum & Next-Point Prediction
 
 本项目是“基于深度学习的多源数据预测与模式分析”的实现，包含：
 - 下一分胜率预测：LSTM / GRU+Attention / Transformer
